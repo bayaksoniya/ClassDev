@@ -1,0 +1,15 @@
+<resources>
+    <string name="Sonia">C39B-Soniya</string>
+    <string name="title_activity_spotify">SpotifyActivity</string>
+    <string name="title_activity_login">LoginActivity</string>
+    <string name="title_activity_dashboard.kt">Dashboard.kt</string>
+    <string name="title_activity_dashboard">Dashboard</string>
+    <string name="title_activity_registration">RegistrationActivity</string>
+    <string name="title_activity_forgot_password">ForgotPassword</string>
+    <string name="title_activity_search_screen">SearchScreen</string>
+    <string name="title_activity_home_screen">HomeScreen</string>
+    <string name="title_activity_profile_screen">ProfileScreen</string>
+    <string name="title_activity_add_product">AddProduct</string>
+    <string name="title_activity_splash">SplashActivity</string>
+    <string name="title_activity_calculator">CalculatorActivity</string>
+</resources>
